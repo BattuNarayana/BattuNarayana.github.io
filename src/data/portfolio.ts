@@ -190,8 +190,8 @@ export const experience: ExperienceItem[] = [
   ];
 
 export const achievements = [
-  { label: "LeetCode Problems Solved", value: "400+" },
-  { label: "CGPA", value: profile.education.cgpa },
+  { label: "LeetCode Problems Solved", value: "250+" },
+  { label: "TCS NQT Programming Score", value: "91.46%" },
   { label: "Selected Projects", value: String(projects.length) },
   { label: "Batch", value: profile.education.batch },
 ];
